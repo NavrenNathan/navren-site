@@ -111,6 +111,11 @@ SERVICE_NAMES = {
     "geo": "Generative engine optimization (GEO)",
     "bellevue-seo": "Bellevue SEO",
 }
+# Audience pages: the SEO + GEO service as offered to that audience.
+# page -> (service name, who it's for)
+AUDIENCE_SERVICES = {
+    "startups": ("SaaS marketing: SEO + GEO for B2B software", "SaaS and B2B software companies"),
+}
 # Service pages about a place carry the areas they serve.
 LOCAL_SERVICES = {"bellevue-seo"}
 POSTS = {
@@ -205,6 +210,18 @@ def graph_for(page, src):
             "provider": {"@type": "Organization", "@id": ORG_ID,
                          "name": ORG["name"], "url": ORG["url"]},
             **({"areaServed": ORG["areaServed"]} if page in LOCAL_SERVICES else {}),
+        })
+    if page in AUDIENCE_SERVICES:
+        name, audience = AUDIENCE_SERVICES[page]
+        g.append({
+            "@type": "Service",
+            "name": name,
+            "serviceType": "SEO + GEO",
+            "description": meta(src, "description"),
+            "url": url(page),
+            "audience": {"@type": "BusinessAudience", "audienceType": audience},
+            "provider": {"@type": "Organization", "@id": ORG_ID,
+                         "name": ORG["name"], "url": ORG["url"]},
         })
     if page in POSTS:
         p = POSTS[page]
