@@ -115,6 +115,7 @@ SERVICE_NAMES = {
 # page -> (service name, who it's for)
 AUDIENCE_SERVICES = {
     "startups": ("SaaS marketing: SEO + GEO for B2B software", "SaaS and B2B software companies"),
+    "commerce": ("DTC marketing: Shopify SEO + GEO for ecommerce brands", "Ecommerce, DTC and Shopify brands"),
 }
 # Service pages about a place carry the areas they serve.
 LOCAL_SERVICES = {"bellevue-seo"}
