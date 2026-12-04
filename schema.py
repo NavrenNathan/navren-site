@@ -117,6 +117,7 @@ AUDIENCE_SERVICES = {
     "startups": ("SaaS marketing: SEO + GEO for B2B software", "SaaS and B2B software companies"),
     "commerce": ("DTC marketing: Shopify SEO + GEO for ecommerce brands", "Ecommerce, DTC and Shopify brands"),
     "professional-services": ("SEO for professional services: SEO + GEO for firms", "Law, accounting, consulting and real estate firms"),
+    "local-business": ("Local SEO services: SEO + GEO for local businesses", "Local and service businesses: hospitality, trades, clinics, salons, gyms and studios"),
 }
 # Service pages about a place carry the areas they serve.
 LOCAL_SERVICES = {"bellevue-seo"}
