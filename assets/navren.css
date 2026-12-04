@@ -753,6 +753,11 @@ html.js .panel.accent.reveal.in .ticks li{
 section.band .panel{ --hair:rgba(240,242,240,.08); --hair-2:rgba(240,242,240,.13); color:var(--paper); background:var(--ink-2); border-color:rgba(11,15,14,.4); box-shadow:0 0 0 6px rgba(255,255,255,.6), 0 0 0 7px rgba(11,15,14,.06), 0 40px 80px -40px rgba(9,26,21,.5); }
 section.band .panel h3{ color:var(--paper); }
 section.band .panel.accent .stat{ color:var(--muted); }
+/* the accent panel stays dark inside a light band, so its links keep the dark-section colours */
+section.band .panel.accent a.inline{ color:var(--paper);
+  background:linear-gradient(var(--jade-bright), var(--jade-bright)) left 100% / 0 1px no-repeat,
+             linear-gradient(var(--hair-3), var(--hair-3)) left 100% / 100% 1px no-repeat; }
+section.band .panel.accent a.inline:hover{ color:#fff; background-size:100% 1px, 100% 1px; }
 
 /* ---------- FAQ ---------- */
 /* Comparison table (GEO page). Hairlines and type follow .faq and .related. */

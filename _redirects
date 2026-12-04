@@ -33,6 +33,7 @@ https://www.navrenagency.com/*  https://navrenagency.com/:splat   301!
 /who-we-help.html   /who-we-help   301!
 /blog-dont-be-camera-shy.html   /blog-dont-be-camera-shy   301!
 /geo.html   /geo   301!
+/bellevue-seo.html   /bellevue-seo   301!
 
 # search.html became seo-for-startups.html. Every old spelling goes straight
 # to the new URL in one hop, never via /search.

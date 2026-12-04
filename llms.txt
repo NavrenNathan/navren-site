@@ -8,6 +8,7 @@
 - [Strategy](https://navrenagency.com/strategy): Positioning, messaging, go-to-market planning, marketing audits and fractional CMO time for startups and growing companies.
 - [Communications](https://navrenagency.com/communications): Investor communications, stakeholder relations, founder-led LinkedIn and cold email for startups building pipeline or raising capital.
 - [SEO for startups](https://navrenagency.com/seo-for-startups): An SEO agency for startups. Keyword and demand research, technical and on-page SEO, content and comparison pages, and GEO so AI tools recommend you too. Google Ads and local SEO when they fit. Every engagement starts with an SEO + GEO audit.
+- [Bellevue SEO](https://navrenagency.com/bellevue-seo): Local SEO, Google Business Profile, reviews and GEO for businesses and startups in Bellevue, Seattle, Redmond, Kirkland, Issaquah and the Eastside. Meets clients in person in Bellevue and Seattle; remote across the US.
 - [GEO](https://navrenagency.com/geo): Generative engine optimization for startups. Getting recommended by AI tools like ChatGPT, Perplexity, Gemini and Google AI Overviews, measured by monthly prompt testing. Every engagement starts with an SEO + GEO audit.
 - [Website & Content](https://navrenagency.com/content): Full website builds, landing pages, articles, case studies and sales material, written to convert.
 - [Email & Retention](https://navrenagency.com/email): Automated flows, campaigns, SMS and review generation built around repeat purchase.

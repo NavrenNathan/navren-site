@@ -93,6 +93,7 @@ PAGES = {
     "communications": ("Communications", "services"),
     "seo-for-startups": ("SEO", "services"),
     "geo": ("GEO", "services"),
+    "bellevue-seo": ("Bellevue SEO", "seo-for-startups"),
     "content": ("Website & Content", "services"),
     "email": ("Email & Retention", "services"),
     "who-we-help": ("Who we help", None),
@@ -103,12 +104,15 @@ PAGES = {
     "small-business-initiative": ("Small Business Initiative", None),
     "small-business-initiative-join": ("Join", "small-business-initiative"),
 }
-SERVICES = {"strategy", "communications", "seo-for-startups", "geo", "content", "email"}
+SERVICES = {"strategy", "communications", "seo-for-startups", "geo", "bellevue-seo", "content", "email"}
 # Service name where the breadcrumb label is too short to stand alone.
 SERVICE_NAMES = {
     "seo-for-startups": "SEO for startups",
     "geo": "Generative engine optimization (GEO)",
+    "bellevue-seo": "Bellevue SEO",
 }
+# Service pages about a place carry the areas they serve.
+LOCAL_SERVICES = {"bellevue-seo"}
 POSTS = {
     "blog-dont-be-camera-shy": {
         "published": "2026-11-13",
@@ -200,6 +204,7 @@ def graph_for(page, src):
             "url": url(page),
             "provider": {"@type": "Organization", "@id": ORG_ID,
                          "name": ORG["name"], "url": ORG["url"]},
+            **({"areaServed": ORG["areaServed"]} if page in LOCAL_SERVICES else {}),
         })
     if page in POSTS:
         p = POSTS[page]
