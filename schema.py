@@ -69,6 +69,8 @@ ORG = {
         "https://www.instagram.com/navrenagency/",
         "https://www.facebook.com/navrenagency",
         "https://www.reddit.com/user/NavrenAgency/",
+        # Google Business Profile (Maps place URL the GBP share link resolves to)
+        "https://www.google.com/maps/place/Navren+Agency/@47.6114663,-122.1827829,17z/data=!3m1!4b1!4m6!3m5!1s0x279f48d863a7bc43:0x1d6a46224c9060a7!8m2!3d47.6114663!4d-122.1827829!16s%2Fg%2F11zdw2t5z9",
     ],
 }
 
