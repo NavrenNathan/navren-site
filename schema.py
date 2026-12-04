@@ -83,7 +83,7 @@ PAGES = {
     "services": ("Services", None),
     "strategy": ("Strategy", "services"),
     "communications": ("Communications", "services"),
-    "search": ("Search", "services"),
+    "search": ("SEO", "services"),
     "geo": ("GEO", "services"),
     "content": ("Website & Content", "services"),
     "email": ("Email & Retention", "services"),
