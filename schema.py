@@ -34,7 +34,7 @@ ORG = {
     "description": "Navren Agency is an SEO + GEO agency for startups. We help you get found on Google and recommended by AI tools like ChatGPT, Perplexity and Google AI Overviews.",
     "address": {
         "@type": "PostalAddress",
-        "streetAddress": "11900 N.E. 1st Street, Suite 300, Building G",
+        "streetAddress": "11900 NE 1st St",
         "addressLocality": "Bellevue",
         "addressRegion": "WA",
         "postalCode": "98005",
