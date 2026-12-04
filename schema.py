@@ -39,6 +39,28 @@ ORG = {
         "postalCode": "98005",
         "addressCountry": "US",
     },
+    # Home base plus the US, as the About and Contact pages describe.
+    "areaServed": [
+        {"@type": "City", "name": "Bellevue, WA"},
+        {"@type": "City", "name": "Seattle, WA"},
+        {"@type": "State", "name": "Washington"},
+        {"@type": "Country", "name": "United States"},
+    ],
+    # Only what the service pages actually describe. Add to this when a
+    # page for a new service goes live, not before.
+    "knowsAbout": [
+        "Search engine optimization",
+        "Local SEO",
+        "Google Ads",
+        "Marketing strategy",
+        "Positioning and messaging",
+        "Go-to-market strategy",
+        "Content marketing",
+        "Website development",
+        "Email marketing",
+        "Investor communications",
+        "LinkedIn marketing",
+    ],
     "sameAs": [
         "https://www.linkedin.com/company/navren-agency/",
         "https://www.instagram.com/navrenagency/",
@@ -136,8 +158,20 @@ def faq(src):
     }
 
 
+WEBSITE = {
+    "@type": "WebSite",
+    "@id": SITE + "/#website",
+    "url": SITE + "/",
+    "name": "Navren",
+    "inLanguage": "en-US",
+    "publisher": {"@id": ORG_ID},
+}
+
+
 def graph_for(page, src):
     g = []
+    if page == "index":
+        g.append(WEBSITE)
     if page in ("index", "contact"):
         g.append(ORG)
     if page != "index":
