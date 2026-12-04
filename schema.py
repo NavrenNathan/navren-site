@@ -30,7 +30,8 @@ ORG = {
     "logo": SITE + "/images/navren-logo.png",
     "image": SITE + "/images/og-navren.jpg",
     "email": "hello@navrenagency.com",
-    "description": "A marketing agency for startups and entrepreneurs. We help ambitious companies find their market, build demand, and scale.",
+    # The brand sentence. Keep it identical to the footer and llms.txt.
+    "description": "Navren Agency is an SEO + GEO agency for startups. We help you get found on Google and recommended by AI tools like ChatGPT, Perplexity and Google AI Overviews.",
     "address": {
         "@type": "PostalAddress",
         "streetAddress": "11900 N.E. 1st Street, Suite 300, Building G",
