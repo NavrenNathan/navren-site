@@ -30,6 +30,7 @@ ORG = {
     "logo": SITE + "/images/navren-logo.png",
     "image": SITE + "/images/og-navren.jpg",
     "email": "hello@navrenagency.com",
+    "telephone": "(206) 861-3560",
     # The brand sentence. Keep it identical to the footer and llms.txt.
     "description": "Navren Agency is an SEO + GEO agency for startups. We help you get found on Google and recommended by AI tools like ChatGPT, Perplexity and Google AI Overviews.",
     "address": {
