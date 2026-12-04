@@ -509,12 +509,17 @@
   });
 
   /* ================================================================ 3 · search — results climb */
-  var QUERIES = ['marketing agency for startups', 'local seo bellevue', 'b2b saas positioning'];
+  /* A page can set its own queries: data-queries="one|two|three" on .hero-vis */
+  var QUERIES = ['seo agency for startups', 'local seo bellevue', 'b2b saas seo agency'];
   reg('search', {
-    init: function(c){ c.st.p = new Float32Array(4); },
+    init: function(c){
+      c.st.p = new Float32Array(4);
+      var own = (c.el.getAttribute('data-queries') || '').split('|').filter(Boolean);
+      c.st.q = own.length ? own : QUERIES;
+    },
     draw: function(c){
       var ctx = c.ctx, S = c.st, w = c.w, h = c.h, P = 12;
-      var tt = reduced ? 10.3 : c.t, cyc = Math.floor(tt / P), T = tt - cyc * P, qi = cyc % 3, q = QUERIES[qi];
+      var tt = reduced ? 10.3 : c.t, cyc = Math.floor(tt / P), T = tt - cyc * P, qi = cyc % S.q.length, q = S.q[qi];
       var A = reduced ? 1 : 1 - sstep(10.9, 11.85, T);
       var pad = clamp(w * .055, 14, 34), fx = Math.round(pad), fw = Math.round(w - 2 * pad);
       var fy = Math.round(clamp(h * .07, 12, 34)), fh = Math.round(clamp(h * .085, 30, 38));

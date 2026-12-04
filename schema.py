@@ -51,6 +51,7 @@ ORG = {
     # page for a new service goes live, not before.
     "knowsAbout": [
         "Search engine optimization",
+        "Generative engine optimization (GEO)",
         "Local SEO",
         "Google Ads",
         "Marketing strategy",
@@ -83,6 +84,7 @@ PAGES = {
     "strategy": ("Strategy", "services"),
     "communications": ("Communications", "services"),
     "search": ("Search", "services"),
+    "geo": ("GEO", "services"),
     "content": ("Website & Content", "services"),
     "email": ("Email & Retention", "services"),
     "who-we-help": ("Who we help", None),
@@ -93,7 +95,9 @@ PAGES = {
     "small-business-initiative": ("Small Business Initiative", None),
     "small-business-initiative-join": ("Join", "small-business-initiative"),
 }
-SERVICES = {"strategy", "communications", "search", "content", "email"}
+SERVICES = {"strategy", "communications", "search", "geo", "content", "email"}
+# Service name where the breadcrumb label is too short to stand alone.
+SERVICE_NAMES = {"geo": "Generative engine optimization (GEO)"}
 POSTS = {
     "blog-dont-be-camera-shy": {
         "published": "2026-11-13",
@@ -180,7 +184,7 @@ def graph_for(page, src):
     if page in SERVICES:
         g.append({
             "@type": "Service",
-            "name": PAGES[page][0],
+            "name": SERVICE_NAMES.get(page, PAGES[page][0]),
             "description": meta(src, "description"),
             "url": url(page),
             "provider": {"@type": "Organization", "@id": ORG_ID,

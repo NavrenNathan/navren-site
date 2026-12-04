@@ -755,6 +755,20 @@ section.band .panel h3{ color:var(--paper); }
 section.band .panel.accent .stat{ color:var(--muted); }
 
 /* ---------- FAQ ---------- */
+/* Comparison table (GEO page). Hairlines and type follow .faq and .related. */
+.compare-wrap{ max-width:1040px; overflow-x:auto; -webkit-overflow-scrolling:touch; }
+.compare{ width:100%; min-width:560px; border-collapse:collapse; font-size:15.5px; line-height:1.6; }
+.compare th, .compare td{ text-align:left; vertical-align:top; padding:16px 20px 16px 0; border-bottom:1px solid color-mix(in srgb, currentColor 13%, transparent); }
+.compare thead th{ font:500 11px/1.4 var(--f-mono); letter-spacing:.14em; text-transform:uppercase; color:var(--jade-bright); padding-top:0; }
+.compare tbody th{ font:700 15px/1.5 var(--f-display); width:22%; }
+.compare td{ color:color-mix(in srgb, currentColor 78%, transparent); width:39%; }
+.compare tbody tr:last-child th, .compare tbody tr:last-child td{ border-bottom:0; }
+@media (max-width: 640px){
+  .compare{ min-width:0; font-size:14px; line-height:1.5; }
+  .compare th, .compare td{ padding:12px 10px 12px 0; }
+  .compare tbody th{ font-size:14px; width:26%; }
+  .compare td{ width:37%; }
+}
 .faq{ counter-reset:q; border-top:1px solid var(--hair-2); max-width:1040px; }
 .faq details{ counter-increment:q; border-bottom:1px solid var(--hair-2); }
 .faq summary{
