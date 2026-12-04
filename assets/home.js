@@ -59,7 +59,7 @@ function DemandField(hero){
     {c:'rgba(61,170,136,.17)', w:1}
   ];
   var bx=[], bn=[0,0,0,0,0];
-  var running=false, inView=true, raf=0, last=0, clock=0, started=false, eProg=0, front=[1,1,1,1,1,1,1];
+  var running=false, inView=true, raf=0, last=0, clock=0, started=false, eProg=0, front=[1,1,1,1,1,1];
   var ptr={x:0,y:0,tx:0,ty:0,s:0,ts:0};
   var tmp=new Float32Array(4);
 
