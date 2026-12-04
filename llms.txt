@@ -7,7 +7,7 @@
 - [Services](https://navrenagency.com/services): Strategy, communications, search, website and content, email and retention. Five disciplines run as one system.
 - [Strategy](https://navrenagency.com/strategy): Positioning, messaging, go-to-market planning, marketing audits and fractional CMO time for startups and growing companies.
 - [Communications](https://navrenagency.com/communications): Investor communications, stakeholder relations, founder-led LinkedIn and cold email for startups building pipeline or raising capital.
-- [Search](https://navrenagency.com/search): Technical and on-page SEO, content built around real demand, local search and Google Ads.
+- [SEO for startups](https://navrenagency.com/seo-for-startups): Technical and on-page SEO, content built around real demand, local search and Google Ads.
 - [GEO](https://navrenagency.com/geo): Generative engine optimization for startups. Getting recommended by AI tools like ChatGPT, Perplexity, Gemini and Google AI Overviews, measured by monthly prompt testing. Every engagement starts with an SEO + GEO audit.
 - [Website & Content](https://navrenagency.com/content): Full website builds, landing pages, articles, case studies and sales material, written to convert.
 - [Email & Retention](https://navrenagency.com/email): Automated flows, campaigns, SMS and review generation built around repeat purchase.

@@ -86,7 +86,7 @@ PAGES = {
     "services": ("Services", None),
     "strategy": ("Strategy", "services"),
     "communications": ("Communications", "services"),
-    "search": ("SEO", "services"),
+    "seo-for-startups": ("SEO", "services"),
     "geo": ("GEO", "services"),
     "content": ("Website & Content", "services"),
     "email": ("Email & Retention", "services"),
@@ -98,9 +98,12 @@ PAGES = {
     "small-business-initiative": ("Small Business Initiative", None),
     "small-business-initiative-join": ("Join", "small-business-initiative"),
 }
-SERVICES = {"strategy", "communications", "search", "geo", "content", "email"}
+SERVICES = {"strategy", "communications", "seo-for-startups", "geo", "content", "email"}
 # Service name where the breadcrumb label is too short to stand alone.
-SERVICE_NAMES = {"geo": "Generative engine optimization (GEO)"}
+SERVICE_NAMES = {
+    "seo-for-startups": "SEO for startups",
+    "geo": "Generative engine optimization (GEO)",
+}
 POSTS = {
     "blog-dont-be-camera-shy": {
         "published": "2026-11-13",

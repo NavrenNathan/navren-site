@@ -25,7 +25,6 @@ https://www.navrenagency.com/*  https://navrenagency.com/:splat   301!
 /professional-services.html   /professional-services   301!
 /program-agreement.html   /program-agreement   301!
 /questionnaire.html   /questionnaire   301!
-/search.html   /search   301!
 /services.html   /services   301!
 /small-business-initiative-join.html   /small-business-initiative-join   301!
 /small-business-initiative.html   /small-business-initiative   301!
@@ -34,3 +33,9 @@ https://www.navrenagency.com/*  https://navrenagency.com/:splat   301!
 /who-we-help.html   /who-we-help   301!
 /blog-dont-be-camera-shy.html   /blog-dont-be-camera-shy   301!
 /geo.html   /geo   301!
+
+# search.html became seo-for-startups.html. Every old spelling goes straight
+# to the new URL in one hop, never via /search.
+/search                  /seo-for-startups   301!
+/search.html             /seo-for-startups   301!
+/seo-for-startups.html   /seo-for-startups   301!
