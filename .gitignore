@@ -32,3 +32,7 @@ www_*.html
 images/* *.png
 images/* *.jpg
 images/* *.jpeg
+
+# Internal audit notes. Kept local: anything committed here is published
+# on navrenagency.com, and this is not meant for the public site.
+SEO-GEO-AUDIT.md
