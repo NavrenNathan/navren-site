@@ -41,10 +41,15 @@ ORG = {
         "postalCode": "98005",
         "addressCountry": "US",
     },
-    # Home base plus the US, as the About and Contact pages describe.
+    # Bellevue, Seattle and the Eastside in person, the rest of the US
+    # remotely. Keep in step with the Bellevue SEO page's "areas" section.
     "areaServed": [
         {"@type": "City", "name": "Bellevue, WA"},
         {"@type": "City", "name": "Seattle, WA"},
+        {"@type": "City", "name": "Redmond, WA"},
+        {"@type": "City", "name": "Kirkland, WA"},
+        {"@type": "City", "name": "Issaquah, WA"},
+        {"@type": "Place", "name": "Eastside, King County, WA"},
         {"@type": "State", "name": "Washington"},
         {"@type": "Country", "name": "United States"},
     ],
